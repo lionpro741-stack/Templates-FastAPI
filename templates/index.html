@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Моя страница</title>
+    <meta charset="utf-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .info {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .counter {
+            font-size: 24px;
+            color: #2196f3;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Моя страница на FastAPI</h1>
+
+        <div class="info">
+            <h2>Переменные из Python:</h2>
+            <p><strong>Имя:</strong> {{ name }}</p>
+            <p><strong>Возраст:</strong> {{ age }}</p>
+            <p><strong>Город:</strong> {{ city }}</p>
+            <p><strong>Сообщение:</strong> {{ message }}</p>
+        </div>
+
+        <div class="counter">
+            Счетчик посещений: {{ counter }}
+        </div>
+
+        <p style="text-align: center; color: green;">
+            ✅ Страница загружена успешно!
+        </p>
+    </div>
+</body>
+</html>
